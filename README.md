@@ -10,7 +10,6 @@ The dashboard provides insights into industry trends, oil and gas production, ma
 
 Explore the interactive Power BI dashboard:
 
-[**View Power BI Dashboard**](https://app.powerbi.com/view?r=eyJrIjoiNmM1NGYwYTMtN2NiZi00NWFkLTg1YzAtNDE5ZjQxYjQyZjVlIiwidCI6IjczNDU4NDQzLTE2MjctNDA5MS04YjM5LTIyMjIxMzQ5MDdjNSIsImMiOjh9)
 
 Download the `.pbix` file from this repository to explore the dashboard and its underlying data model.
 
